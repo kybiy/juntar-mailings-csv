@@ -1,0 +1,5 @@
+target/
+dist/
+backup-original/
+# Copia antiga da classe principal, sem uso.
+/src/main/java/com/
