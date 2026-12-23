@@ -7,6 +7,12 @@ App para Windows que junta vários arquivos CSV em um só, combinando as colunas
 > Ele pode não servir para outros casos: os CSVs precisam ter cabeçalho na primeira linha e nomes de coluna equivalentes aos do arquivo-modelo.
 > Ele é compartilhado como está, sem garantia nem suporte. Faça uma cópia dos seus arquivos e confira o resultado antes de usar.
 
+## Baixar
+
+**[Baixar a versão portátil 1.0.0 para Windows 64 bits (27 MB)](https://github.com/kybiy/juntar-mailings-csv/raw/downloads/JuntarMailings-portatil.zip)**
+
+Não precisa instalar o app nem o Java. Extraia o ZIP inteiro em uma pasta e abra o `JuntarMailings.exe`, mantendo-o junto das pastas `app` e `runtime`. O app não tem assinatura digital, então o Windows pode mostrar um aviso na primeira abertura.
+
 ## Fotos
 
 | Tema claro | Tema escuro |
